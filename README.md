@@ -3,6 +3,8 @@
 
 ## Tools
 
+[Sofia](https://www.sofia-post.com/en) Schedule social posts and compare engagement across networks from a calendar or an AI assistant.
+
 [VoiceForms](https://voiceforms.anvevoice.app) AI voice forms for marketers. Collect feedback, surveys, and reviews with voice.
 
 ## Contributing
